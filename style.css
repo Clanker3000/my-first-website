@@ -1,0 +1,66 @@
+body {
+    animation: colorCycle 12s infinite alternate;
+}
+
+@keyframes colorCycle {
+    2% { background-color: ghostwhite;
+    }
+    4% { background-color: aliceblue;
+    }
+     6%{ background-color: ivory;
+    }
+     8% { background-color: mintcream;
+    }
+    10% { background-color: honeydew;
+    }
+    12% { background-color: seashell;
+    }
+    14% { background-color: lavenderblush;
+    }
+    16% { background-color: cornsilk;
+    }
+    18% { background-color: lemonchiffon;
+    }
+    20% { background-color: mistyrose;
+    }
+    22% { background-color: beige;
+    }
+    24% { background-color: powderblue;
+    }
+    26% { background-color: peachpuff;
+    }
+    28% { background-color: wheat;
+    }
+    30% { background-color: lavender;
+    }
+    32% { background-color: lightblue;
+    }
+    34% { background-color: paleturquoise;
+    }
+    36% { background-color: lightpink;
+    }
+    38% { background-color: palegreen;
+    }
+    40% { background-color: thistle;
+    }
+    42% { background-color: lightskyblue;
+    }
+    44% { background-color: pink;
+    }
+    46% { background-color: lightgreen;
+    }
+    48% { background-color: skyblue;
+    }
+    50% { background-color: plum;
+    }
+    52% { background-color: aquamarine;
+    }
+    54% { background-color: violet;
+    }
+    56% { background-color: yellowgreen;
+    }
+    58% { background-color:mediumpurple;
+    }
+    60% { background-color: hotpink;
+    }
+}
