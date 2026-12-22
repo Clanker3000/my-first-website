@@ -1,66 +1,155 @@
+
 body {
-    animation: colorCycle 12s infinite alternate;
+    animation: colorCycle 60s infinite alternate;
 }
 
 @keyframes colorCycle {
-    2% { background-color: ghostwhite;
-    }
-    4% { background-color: aliceblue;
-    }
-     6%{ background-color: ivory;
-    }
-     8% { background-color: mintcream;
-    }
-    10% { background-color: honeydew;
-    }
-    12% { background-color: seashell;
-    }
-    14% { background-color: lavenderblush;
-    }
-    16% { background-color: cornsilk;
-    }
-    18% { background-color: lemonchiffon;
-    }
-    20% { background-color: mistyrose;
-    }
-    22% { background-color: beige;
-    }
-    24% { background-color: powderblue;
-    }
-    26% { background-color: peachpuff;
-    }
-    28% { background-color: wheat;
-    }
-    30% { background-color: lavender;
-    }
-    32% { background-color: lightblue;
-    }
-    34% { background-color: paleturquoise;
-    }
-    36% { background-color: lightpink;
-    }
-    38% { background-color: palegreen;
-    }
-    40% { background-color: thistle;
-    }
-    42% { background-color: lightskyblue;
-    }
-    44% { background-color: pink;
-    }
-    46% { background-color: lightgreen;
-    }
-    48% { background-color: skyblue;
-    }
-    50% { background-color: plum;
-    }
-    52% { background-color: aquamarine;
-    }
-    54% { background-color: violet;
-    }
-    56% { background-color: yellowgreen;
-    }
-    58% { background-color:mediumpurple;
-    }
-    60% { background-color: hotpink;
-    }
+    0% { background-color: white; }
+    0.6803% { background-color: ivory; }
+    1.3605% { background-color: lightyellow; }
+    2.0408% { background-color: mintcream; }
+    2.7211% { background-color: azure; }
+    3.4014% { background-color: snow; }
+    4.0816% { background-color: honeydew; }
+    4.7619% { background-color: floralwhite; }
+    5.4422% { background-color: lightcyan; }
+    6.1224% { background-color: ghostwhite; }
+    6.8027% { background-color: lemonchiffon; }
+    7.4830% { background-color: cornsilk; }
+    8.1633% { background-color: lightgoldenrodyellow; }
+    8.8435% { background-color: aliceblue; }
+    9.5238% { background-color: yellow; }
+    10.2041% { background-color: seashell; }
+    10.8844% { background-color: oldlace; }
+    11.5646% { background-color: whitesmoke; }
+    12.2449% { background-color: lavenderblush; }
+    12.9252% { background-color: beige; }
+    13.6054% { background-color: linen; }
+    14.2857% { background-color: papayawhip; }
+    14.9660% { background-color: blanchedalmond; }
+    15.6463% { background-color: antiquewhite; }
+    16.3265% { background-color: mistyrose; }
+    17.0068% { background-color: aquamarine; }
+    17.6871% { background-color: bisque; }
+    18.3673% { background-color: greenyellow; }
+    19.0476% { background-color: lavender; }
+    19.7279% { background-color: moccasin; }
+    20.4082% { background-color: palegoldenrod; }
+    21.0884% { background-color: aqua; }
+    21.7687% { background-color: cyan; }
+    22.4490% { background-color: palegreen; }
+    23.1293% { background-color: khaki; }
+    23.8095% { background-color: navajowhite; }
+    24.4898% { background-color: paleturquoise; }
+    25.1701% { background-color: chartreuse; }
+    25.8503% { background-color: wheat; }
+    26.5306% { background-color: peachpuff; }
+    27.2109% { background-color: lawngreen; }
+    27.8912% { background-color: springgreen; }
+    28.5714% { background-color: gainsboro; }
+    29.2517% { background-color: lime; }
+    29.9320% { background-color: mediumspringgreen; }
+    30.6122% { background-color: gold; }
+    31.2925% { background-color: lightgreen; }
+    31.9728% { background-color: powderblue; }
+    32.6531% { background-color: lightgray; }
+    33.3333% { background-color: lightgrey; }
+    34.0136% { background-color: lightblue; }
+    34.6939% { background-color: pink; }
+    35.3741% { background-color: turquoise; }
+    36.0544% { background-color: lightpink; }
+    36.7347% { background-color: thistle; }
+    37.4150% { background-color: lightskyblue; }
+    38.0952% { background-color: skyblue; }
+    38.7755% { background-color: lightsteelblue; }
+    39.4558% { background-color: silver; }
+    40.1361% { background-color: burlywood; }
+    40.8163% { background-color: mediumturquoise; }
+    41.4966% { background-color: yellowgreen; }
+    42.1769% { background-color: mediumaquamarine; }
+    42.8571% { background-color: darkturquoise; }
+    43.5374% { background-color: tan; }
+    44.2177% { background-color: orange; }
+    44.8980% { background-color: lightsalmon; }
+    45.5782% { background-color: sandybrown; }
+    46.2585% { background-color: darkkhaki; }
+    46.9388% { background-color: plum; }
+    47.6190% { background-color: limegreen; }
+    48.2993% { background-color: deepskyblue; }
+    48.9796% { background-color: darkseagreen; }
+    49.6599% { background-color: goldenrod; }
+    50.3401% { background-color: darksalmon; }
+    51.0204% { background-color: violet; }
+    51.7007% { background-color: darkorange; }
+    52.3810% { background-color: darkgray; }
+    53.0612% { background-color: darkgrey; }
+    53.7415% { background-color: coral; }
+    54.4218% { background-color: salmon; }
+    55.1020% { background-color: lightcoral; }
+    55.7823% { background-color: lightseagreen; }
+    56.4626% { background-color: hotpink; }
+    57.1429% { background-color: mediumseagreen; }
+    57.8231% { background-color: rosybrown; }
+    58.5034% { background-color: orchid; }
+    59.1837% { background-color: tomato; }
+    59.8639% { background-color: cornflowerblue; }
+    60.5442% { background-color: peru; }
+    61.2245% { background-color: cadetblue; }
+    61.9048% { background-color: palevioletred; }
+    62.5850% { background-color: fuchsia; }
+    63.2653% { background-color: magenta; }
+    63.9456% { background-color: dodgerblue; }
+    64.6259% { background-color: darkgoldenrod; }
+    65.3061% { background-color: orangered; }
+    65.9864% { background-color: chocolate; }
+    66.6667% { background-color: deeppink; }
+    67.3469% { background-color: lightslategray; }
+    68.0272% { background-color: lightslategrey; }
+    68.7075% { background-color: mediumpurple; }
+    69.3878% { background-color: olivedrab; }
+    70.0680% { background-color: mediumorchid; }
+    70.7483% { background-color: gray; }
+    71.4286% { background-color: grey; }
+    72.1088% { background-color: indianred; }
+    72.7891% { background-color: red; }
+    73.4694% { background-color: slategray; }
+    74.1497% { background-color: slategrey; }
+    74.8299% { background-color: steelblue; }
+    75.5102% { background-color: darkcyan; }
+    76.1905% { background-color: mediumslateblue; }
+    76.8707% { background-color: olive; }
+    77.5510% { background-color: seagreen; }
+    78.2313% { background-color: forestgreen; }
+    78.9116% { background-color: teal; }
+    79.5918% { background-color: royalblue; }
+    80.2721% { background-color: crimson; }
+    80.9524% { background-color: green; }
+    81.6327% { background-color: slateblue; }
+    82.3129% { background-color: mediumvioletred; }
+    82.9932% { background-color: dimgray; }
+    83.6735% { background-color: dimgrey; }
+    84.3537% { background-color: sienna; }
+    85.0340% { background-color: darkorchid; }
+    85.7143% { background-color: darkolivegreen; }
+    86.3946% { background-color: blueviolet; }
+    87.0748% { background-color: darkviolet; }
+    87.7551% { background-color: firebrick; }
+    88.4354% { background-color: brown; }
+    89.1156% { background-color: saddlebrown; }
+    89.7959% { background-color: darkgreen; }
+    90.4762% { background-color: rebeccapurple; }
+    91.1565% { background-color: darkmagenta; }
+    91.8367% { background-color: blue; }
+    92.5170% { background-color: darkslategray; }
+    93.1973% { background-color: darkslategrey; }
+    93.8776% { background-color: darkslateblue; }
+    94.5578% { background-color: purple; }
+    95.2381% { background-color: darkred; }
+    95.9184% { background-color: maroon; }
+    96.5986% { background-color: mediumblue; }
+    97.2789% { background-color: indigo; }
+    97.9592% { background-color: midnightblue; }
+    98.6395% { background-color: darkblue; }
+    99.3197% { background-color: navy; }
+    100% { background-color: black; }
 }
