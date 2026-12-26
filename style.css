@@ -1,4 +1,8 @@
 
+/* ==============================
+   BACKGROUND ANIMATION
+============================== */
+
 body {
     animation: colorCycle 12s infinite alternate;
 }
@@ -36,10 +40,30 @@ body {
     100% { background-color: palegreen; }
 }
 
+
+/* ==============================
+   TEXT STYLING
+============================== */
+
 .center {
     text-align: center;
 }
+
+
+/* ==============================
+   IMAGE STYLING
+============================== */
+
 .photo {
     width: 250px;
     height: auto;
+}
+
+/* ==============================
+   LINK STYLING
+============================== */
+
+a {
+    color: black;
+    text-decoration: none;
 }
